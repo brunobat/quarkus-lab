@@ -7,7 +7,8 @@ independent Quarkus application exploring an observability extension.
 - **`micrometer-*`** — Micrometer metrics demos (Prometheus, LGTM, OTel bridge, custom metrics, filters, LangChain4j)
 - **`infra/`** — Docker Compose stacks for local backends (Jaeger, OTel Collector, Prometheus, PostgreSQL, Grafana LGTM)
 
-All modules are aligned to **Quarkus 3.40.1** and share the parent POM
+Modules are aligned to **Quarkus 4.0.0** (except `otel-mcp-server`, `otel-mcp-client` and
+`micrometer-otel-bootui`, on 3.40.1 until their extensions support Quarkus 4) and share the parent POM
 `com.brunobat:quarkus-lab` (Java 21).
 
 ## Build & run

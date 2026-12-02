@@ -12,7 +12,7 @@
     <properties>
         <!-- Aligned Quarkus platform version for all modules. Override locally in a module
              (e.g. uncomment its 999-SNAPSHOT line) for manual testing. -->
-        <quarkus.platform.version>3.40.1</quarkus.platform.version>
+        <quarkus.platform.version>4.0.0</quarkus.platform.version>
         <!-- Shared compiler config for all modules; override locally if a module needs it. -->
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <maven.compiler.release>21</maven.compiler.release>

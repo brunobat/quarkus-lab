@@ -30,7 +30,7 @@ services:
     ports:
       - "8889:8889"
       - "4317:4317"   # OTLP gRPC receiver
-      - "4318:4318"   # OTLP HTTP receiver, not yet used by Quarkus, optional
+      - "4318:4318"   # OTLP HTTP receiver, Quarkus 4 default
 
   prometheus:
     networks:

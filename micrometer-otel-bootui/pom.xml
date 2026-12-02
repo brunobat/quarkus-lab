@@ -14,6 +14,8 @@
 
     <properties>
         <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
+        <!-- Held back: no BootUI release supports Quarkus 4 (Jackson 3) yet. Remove once there is one. -->
+        <quarkus.platform.version>3.40.1</quarkus.platform.version>
 <!--        <quarkus.platform.version>999-SNAPSHOT</quarkus.platform.version>-->
         <bootui-quarkus.version>1.15.0</bootui-quarkus.version>
     </properties>

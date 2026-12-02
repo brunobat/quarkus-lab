@@ -12,15 +12,17 @@
     <artifactId>otel-mcp-grafana</artifactId>
 
     <properties>
-        <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
+        <!-- Back to io.quarkus.platform once the platform 4.0.0 is released. -->
+        <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
+        <quarkus-langchain4j.version>2.0.0.CR1</quarkus-langchain4j.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
             <dependency>
-                <groupId>${quarkus.platform.group-id}</groupId>
+                <groupId>io.quarkiverse.langchain4j</groupId>
                 <artifactId>quarkus-langchain4j-bom</artifactId>
-                <version>${quarkus.platform.version}</version>
+                <version>${quarkus-langchain4j.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>

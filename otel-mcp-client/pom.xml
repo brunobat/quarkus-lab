@@ -14,6 +14,8 @@
 
     <properties>
         <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
+        <!-- Held back: no quarkus-mcp-server release supports Quarkus 4 (Jackson 3) yet. Remove once there is one. -->
+        <quarkus.platform.version>3.40.1</quarkus.platform.version>
         <quarkus-mcp-server.version>1.12.0</quarkus-mcp-server.version>
     </properties>
 

@@ -1,6 +1,6 @@
 package com.brunobat;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;

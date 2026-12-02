@@ -14,7 +14,7 @@ Multi-module Maven project (`pom.xml` at root with `<packaging>pom</packaging>`)
 
 The root `pom.xml` centralizes config so modules stay lean and aligned. Defined once in the parent and inherited by all modules:
 
-- `quarkus.platform.version` — **3.40.1** (all modules are aligned; do not re-scatter per-module versions)
+- `quarkus.platform.version` — **4.0.0** (all modules are aligned; do not re-scatter per-module versions). Exceptions, held back on 3.40.1 until their extension supports Quarkus 4: `otel-mcp-server`, `otel-mcp-client` (quarkus-mcp-server) and `micrometer-otel-bootui` (BootUI)
 - `quarkus.platform.artifact-id` = `quarkus-bom`, plus a default `quarkus.platform.group-id` = `io.quarkus`
 - The `quarkus-bom` import in `<dependencyManagement>`
 - `compiler-plugin.version`, `maven.compiler.release` (21), `surefire-plugin.version`, source/reporting encodings, and `skipITs` (true)

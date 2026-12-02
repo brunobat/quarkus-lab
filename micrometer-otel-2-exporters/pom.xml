@@ -15,8 +15,28 @@
     <properties>
         <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
 <!--        <quarkus.platform.version>999-SNAPSHOT</quarkus.platform.version>-->
+        <!-- Vert.x 5 support. The Azure exporter has no Quarkus 4 release yet and, without these, silently exports
+             nothing. Remove once there is one. -->
+        <azure-core-http-vertx.version>1.3.0</azure-core-http-vertx.version>
+        <azure-core.version>1.61.0</azure-core.version>
+        <quarkus-opentelemetry-exporter-azure.version>3.40.1.0</quarkus-opentelemetry-exporter-azure.version>
     </properties>
 
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>com.azure</groupId>
+                <artifactId>azure-core-http-vertx</artifactId>
+                <version>${azure-core-http-vertx.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.azure</groupId>
+                <artifactId>azure-core</artifactId>
+                <version>${azure-core.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <dependencies>
         <dependency>
@@ -26,7 +46,7 @@
         <dependency>
             <groupId>io.quarkiverse.opentelemetry.exporter</groupId>
             <artifactId>quarkus-opentelemetry-exporter-azure</artifactId>
-            <version>3.31.4.0</version>
+            <version>${quarkus-opentelemetry-exporter-azure.version}</version>
         </dependency>
 <!--        <dependency>-->
 <!--            <groupId>io.quarkus</groupId>-->
